@@ -65,6 +65,8 @@ methodology_summary: |
 
   Result: 100 unique ranked candidates, 0% honeypot rate, 95% India-based,
   fully traceable plain-English reasoning per candidate.
+  Ranked output provided as both CSV (Shankaracharya.csv) and styled XLSX
+  (Shankaracharya_ranked_candidates.xlsx) with top-10 highlighted and a Summary sheet.
 
 # ============================================================================
 # Declarations

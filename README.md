@@ -115,7 +115,7 @@ python validate_submission.py submission.csv
 # → Submission is valid.
 ```
 
-Verified stats on `submission.csv`:
+Verified stats on `Shankaracharya.csv` / `Shankaracharya_ranked_candidates.xlsx`:
 - 100 rows, ranks 1–100, all unique candidate IDs
 - All IDs exist in `candidates.jsonl`
 - Scores strictly non-increasing (100/100 distinct values at 4dp)
@@ -124,6 +124,10 @@ Verified stats on `submission.csv`:
 - 95/100 candidates in India
 - Runtime: ~35 seconds on CPU
 
+The XLSX file (`Shankaracharya_ranked_candidates.xlsx`) contains two sheets:
+- **Ranked Candidates** — all 100 rows with purple header, top-10 highlighted in green, frozen header, auto-filter
+- **Summary** — team info, score range, top candidate, key quality metrics
+
 ---
 
 ## Files
@@ -131,7 +135,8 @@ Verified stats on `submission.csv`:
 | File | Description |
 |------|-------------|
 | `rank.py` | Main ranking script (~600 lines) |
-| `shankaracharya.csv` | Top-100 ranked candidates (submission file) |
+| `Shankaracharya.csv` | Top-100 ranked candidates — CSV submission file |
+| `Shankaracharya_ranked_candidates.xlsx` | Top-100 ranked candidates — styled XLSX with Summary sheet |
 | `requirements.txt` | Python dependencies |
 | `job_description.txt` | Redrob JD used for scoring |
 | `submission_metadata.yaml` | Submission portal metadata |
