@@ -1,0 +1,77 @@
+# Redrob Hackathon — Submission Metadata
+# Generated from submission_metadata_template.yaml
+# Section 10.2 / 10.3 — submit this file at the portal and include in GitHub repo root.
+
+# ============================================================================
+# Team identity
+# ============================================================================
+team_name: "Shankaracharya"
+
+primary_contact:
+  name: "Sana Venkata Brahmaiah"
+  email: "brammaayyadsai@gmail.com"
+  phone: "+91-9972033600"
+
+team_members:
+  - name: "Sana Venkata Brahmaiah"
+    email: "brammaayyadsai@gmail.com"
+    role: "Team Lead / ML Engineer"
+
+# ============================================================================
+# Code and reproducibility
+# ============================================================================
+github_repo: "https://github.com/Brammaayya/redrob-hackathon"
+
+sandbox_link: "https://colab.research.google.com/github/Brammaayya/redrob-hackathon/blob/main/sandbox_demo.ipynb"
+# Colab notebook included in this repo — runs rank.py on sample_candidates.json end-to-end
+
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv"
+
+# ============================================================================
+# Compute environment
+# ============================================================================
+compute:
+  platform: "Local Windows machine"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.11"
+  os: "Windows 11"
+  uses_gpu_for_inference: false         # CPU-only — no GPU used
+  has_network_during_ranking: false     # No API calls during ranking step
+  pre_computation_required: false       # No pre-computation needed
+  pre_computation_time_minutes: 0
+
+# ============================================================================
+# Approach summary
+# ============================================================================
+methodology_summary: |
+  5-stage CPU-only AI ranking pipeline processing 100,000 candidates in ~35 s.
+
+  Stage 1: TF-IDF pre-filter (sklearn bigram TF-IDF, 60K features) — cosine
+  similarity against JD selects Top-1000 [O(n) retrieval].
+
+  Stage 2: Semantic re-rank using all-MiniLM-L6-v2 (384-dim) on Top-1000.
+  SSL-safe fallback to TF-IDF if model download fails.
+
+  Stage 3-5: 7 independent feature scorers (Skills 0.18, Semantic 0.18,
+  CareerQuality 0.17, Engagement 0.15, TF-IDF 0.12, Experience 0.10,
+  Quality 0.05, Location 0.05) combined in a weighted ensemble.
+
+  Key differentiators: All 23 Redrob behavioral signals integrated; hard
+  consulting-only disqualifier (TCS/Infosys/Wipro entire career → score ~0);
+  honeypot detection (expert skills + duration_months=0 → penalty);
+  sentinel-value correction for offer_acceptance_rate=-1 and
+  github_activity_score=-1; tie-breaking by candidate_id ascending.
+
+  Result: 100 unique ranked candidates, 0% honeypot rate, 95% India-based,
+  fully traceable plain-English reasoning per candidate.
+
+# ============================================================================
+# Declarations
+# ============================================================================
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true           # Honeypot detection implemented in score_skills()
+  reproduction_tested: true           # Tested: ~35s runtime, validate_submission.py passes

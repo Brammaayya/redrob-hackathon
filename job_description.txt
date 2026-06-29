@@ -1,0 +1,80 @@
+Job Description: Senior AI Engineer — Founding Team
+Company: Redrob AI (Series A AI-native talent intelligence platform)
+Location: Pune/Noida, India (Hybrid) | Open to relocation from Tier-1 Indian cities
+Employment Type: Full-time
+Experience Required: 5–9 years
+
+What you'd actually be doing
+-----------------------------
+Own the intelligence layer of Redrob's product — the ranking, retrieval, and matching
+systems that decide what recruiters see when they search for candidates.
+- Audit existing BM25 + rule-based scoring and identify top leverage improvements
+- Ship a v2 ranking system using embeddings, hybrid retrieval, and LLM-based re-ranking
+- Build evaluation infrastructure: offline benchmarks (NDCG, MRR, MAP), A/B testing,
+  recruiter feedback loops
+- Drive long-term architecture for candidate-JD matching at scale
+- Mentor next-round engineering hires
+
+Things you absolutely need
+---------------------------
+- Production experience with embeddings-based retrieval (sentence-transformers, OpenAI
+  embeddings, BGE, E5) deployed to real users — embedding drift, index refresh,
+  retrieval-quality regression in production
+- Production experience with vector databases or hybrid search infrastructure:
+  Pinecone, Weaviate, Qdrant, Milvus, OpenSearch, Elasticsearch, FAISS
+- Strong Python — code quality matters
+- Hands-on experience designing evaluation frameworks for ranking systems:
+  NDCG, MRR, MAP, offline-to-online correlation, A/B test interpretation
+
+Nice to have
+-------------
+- LLM fine-tuning experience: LoRA, QLoRA, PEFT
+- Learning-to-rank models (XGBoost-based or neural)
+- Prior exposure to HR-tech, recruiting tech, or marketplace products
+- Distributed systems or large-scale inference optimisation
+- Open-source AI/ML contributions
+
+Explicit disqualifiers
+-----------------------
+- Candidates whose entire career is at consulting/IT-services firms:
+  TCS, Infosys, Wipro, Accenture, Cognizant, Capgemini — without product-company experience
+- Pure research environments with no production deployment
+- Primary expertise in computer vision, speech, or robotics without significant NLP/IR
+- Senior engineers who have not written production code in the last 18 months
+- AI experience only from LangChain/OpenAI API demos (< 12 months, no pre-LLM background)
+
+Ideal candidate profile
+------------------------
+- 6-8 years total, of which 4-5 are at product companies (not pure IT services)
+- Has shipped at least one end-to-end ranking, search, or recommendation system at scale
+- Strong opinions on retrieval (hybrid vs dense), evaluation (offline vs online),
+  and LLM integration (fine-tune vs prompt)
+- Located in or willing to relocate to Pune, Noida, Delhi NCR, Hyderabad, or Mumbai
+- Active on platform; sub-30 day notice period preferred
+
+
+Responsibilities
+-----------------
+- Design and implement end-to-end machine learning pipelines (training, evaluation, deployment)
+- Work with Large Language Models (LLMs): fine-tuning, prompt engineering, RAG architectures
+- Build and operate vector search / embedding systems (Pinecone, Weaviate, Milvus, FAISS)
+- Collaborate with data engineers on feature pipelines (Spark, Airflow, dbt, Kafka)
+- Deploy and monitor models in production using MLOps tooling (MLflow, BentoML, Weights & Biases)
+- Champion responsible AI practices: bias evaluation, model cards, explainability
+
+Requirements
+------------
+- 4+ years of experience in ML engineering or applied AI research
+- Expert-level Python; fluency with PyTorch, TensorFlow, HuggingFace Transformers, scikit-learn
+- Hands-on NLP / LLM experience: tokenisation, fine-tuning, LoRA/PEFT, embeddings, semantic search
+- Cloud experience: AWS (SageMaker, Lambda) or GCP (Vertex AI) or Azure ML
+- Comfortable with Docker, Kubernetes, CI/CD for model delivery
+- Strong communication skills; ability to translate ambiguous business problems into ML solutions
+
+Nice to Have
+-----------
+- Open-source contributions or public GitHub projects
+- Experience with speech models (TTS, ASR, Speech Recognition) or computer-vision systems
+- Distributed training: DeepSpeed, FSDP, Megatron
+- MLOps: model monitoring, feature stores, A/B testing, drift detection
+- Vector databases: Milvus, FAISS, Chroma, Weaviate, Pinecone

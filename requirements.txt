@@ -1,0 +1,9 @@
+# Core dependencies
+numpy>=1.24.0
+scikit-learn>=1.4.0
+
+# Optional – semantic re-ranking (recommended; ~90 MB download on first run)
+sentence-transformers>=2.7.0
+
+# Optional – progress bars during embedding
+tqdm>=4.66.0
